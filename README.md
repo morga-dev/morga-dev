@@ -20,13 +20,13 @@
 <h1 align="center">Hola, soy Diego Morga 👋</h1>
 
 <p align="center">
-Desarrollador de Software • Estudiante de Ingeniería de Software
+Desarrollador de Software • Egresado de Ingeniería de Software
 </p>
 
-<h2 align="left">👩‍💻  Sobre mí</h2>
+<h2 align="left">👨‍💻 Sobre mí</h2>
 
 <p align="left">
-Soy estudiante de Ingeniería de Software. Me gusta desarrollar aplicaciones web, aprender nuevas tecnologías y construir soluciones que resuelvan problemas reales.
+Soy egresado de Ingeniería de Software, en espera del proceso de titulación. Me gusta desarrollar aplicaciones web, aprender nuevas tecnologías y construir soluciones que resuelvan problemas reales.
 
 </p>
 
@@ -34,7 +34,20 @@ Soy estudiante de Ingeniería de Software. Me gusta desarrollar aplicaciones web
 <h3 data-importer="text" align="left">💻 Lenguajes</h3>
 
 <div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+</div>
+
+
+###
+
+<h3 data-importer="text" align="left">🎨 Frontend</h3>
+
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" height="40" alt="angular logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
   <img width="12" />
@@ -43,18 +56,6 @@ Soy estudiante de Ingeniería de Software. Me gusta desarrollar aplicaciones web
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-</div>
-
-###
-
-<h3 data-importer="text" align="left">🎨 Frontend</h3>
-
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
 </div>
 
 <h3 data-importer="text" align="left">⚙️   Backend</h3>
@@ -95,7 +96,7 @@ Soy estudiante de Ingeniería de Software. Me gusta desarrollar aplicaciones web
 
 <h3 data-importer="text" align="left">🏫 Actualmente</h3>
 
-<p data-importer="text" align="left">- Estudiando Ingeniería de Software.<br>- Aprendiendo más sobre arquitectura de software, buenas prácticas y desarrollo Full Stack.<br>- Construyendo proyectos con Angular, NestJS y TypeScript.</p>
+<p data-importer="text" align="left">- Trabajando como Desarrollador de Software Full Stack.<br>- Aprendiendo más sobre arquitectura de software y buenas prácticas.<br>- Construyendo proyectos con Angular, NestJS y TypeScript.</p>
 
 ##
 ![Snake animation](https://raw.githubusercontent.com/morga-dev/morga-dev/output/github-contribution-grid-snake-dark.svg)
